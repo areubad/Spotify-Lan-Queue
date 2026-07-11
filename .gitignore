@@ -1,0 +1,12 @@
+# Local secrets and generated credentials
+.env
+.env.*
+!.env.example
+tokens.json
+**/tokens.json
+*.key
+*-key.pem
+
+# Dependencies and logs
+node_modules/
+*.log
